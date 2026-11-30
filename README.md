@@ -297,3 +297,69 @@ GitHub: [@Makdev85](https://github.com/Makdev85)
 If you find this project interesting, consider giving the repository a ⭐ on GitHub!
 
 **CampusPrint — Making college printing simpler through cloud-native technology.**
+
+---
+
+## 📸 Project Screenshots
+
+### 1. CampusPrint Application
+
+The deployed CampusPrint self-service printing application.
+
+![CampusPrint Homepage](docs/screenshots/campusprint-homepage.png)
+
+### 2. AWS EKS Infrastructure
+
+Amazon EKS cluster running the CampusPrint workloads.
+
+![AWS EKS Cluster](docs/screenshots/aws-eks-cluster.png)
+
+### 3. Docker Hub
+
+Published Docker images and version tags.
+
+![Docker Hub Image Tags](docs/screenshots/dockerhub-image-tags.png)
+
+### 4. Kubernetes Deployment
+
+CampusPrint application pods running on Amazon EKS.
+
+![EKS Deployment Pods](docs/screenshots/eks-deployment-pods.png)
+
+### 5. Horizontal Pod Autoscaler (HPA)
+
+Kubernetes autoscaling configuration and replica management.
+
+![Kubernetes HPA](docs/screenshots/kubernetes-hpa.png)
+
+### 6. GitHub Actions CI/CD
+
+Automated CI/CD workflow execution.
+
+![GitHub Actions Success](docs/screenshots/github-actions-success.png)
+
+### 7. Automated Deployment
+
+Application deployment update workflow.
+
+![Automatic Deployment](docs/screenshots/automatic-deployment.png)
+
+### 8. Slack CI/CD Notifications
+
+Slack notifications for CI/CD pipeline status updates.
+
+![Slack CI/CD Notification](docs/screenshots/slack-cicd-notification.png)
+
+### 9. Slack HPA Alerts
+
+Slack alerts for Kubernetes HPA monitoring and scaling events.
+
+![Slack HPA Alert](docs/screenshots/slack-hpa-alert.png)
+
+### 10. Grafana Monitoring Dashboard
+
+Monitoring and visualization of Kubernetes workloads and infrastructure metrics.
+
+![Grafana Dashboard](docs/screenshots/grafana-dashboard.png)
+
+---
