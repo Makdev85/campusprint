@@ -435,6 +435,7 @@ Through this project, I gained practical experience with:
 B.Tech Computer Science Engineering
 
 GitHub: [@Makdev85](https://github.com/Makdev85)
+LinkedIn: [mak-dev85](https://www.linkedin.com/in/mak-dev85/)
 
 ## ⭐ Support
 
